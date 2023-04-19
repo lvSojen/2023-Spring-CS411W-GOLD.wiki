@@ -9,13 +9,13 @@ computers and their applications.
 GUI (Graphical User Interface): A user interface that allows users to interact with
 computers or computer programs.
 
-**HTML**: (HyperText Markup Language): The standard markup language for building web
+**HTML** (HyperText Markup Language): The standard markup language for building web
 browsers.
 
 **Internet Access**: A router that connects with Wi-Fi.
 
-**ORM**: (Object Relational Mapping) Django's ORM is a database API, allowing allowing the user to use Django models to directly insert, delete or query database information.
+**ORM** (Object Relational Mapping) Django's ORM is a database API, allowing allowing the user to use Django models to directly insert, delete or query database information.
 
-**REST**: (Representational State Transfer Protocol) API: A service or web API conforming to the REST design style.
+**REST** (Representational State Transfer Protocol) API: A service or web API conforming to the REST design style.
 
 **User**: Another word referring to a customer. It is anyone who accesses the website intending to use the product.
