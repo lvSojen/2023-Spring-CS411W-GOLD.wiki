@@ -19,5 +19,5 @@ Please follow our user manual step-by-step for the best experience, and reach ou
   * [The Solution](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/wiki#the-solution)
   * [Table of Contents](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/wiki#table-of-contents)
 * [Glossary and Definitions](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/wiki/Glossary-and-Definitions)
-* [Setting up the Back-End](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/wiki/Setting-up-the-Back-End)
-* [Setting up the Front-End](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/wiki/Setting-up-the-Front-End)
+* [Setting up the Back End](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/wiki/Setting-up-the-Back-End)
+* [Setting up the Front End](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/wiki/Setting-up-the-Front-End)
