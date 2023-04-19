@@ -1,21 +1,22 @@
-**Authors**: Estefania Barron, Vaelyn Dulce, Thomas Harlow, Natalie Mohun, Joshua Wang, and Yao Wang
-# Glossary
-**API** (Application Programming Interface): Rules explaining the communication between
-computers and their applications.
+**Authors**: Vaelyn Dulce and Natalie Mohun
 
-**CSS** (Cascading Style Sheets): A style sheet language used for web and mobile browsers. 
+**API (Application Programming Interface)** - Rules explaining the communication between computers and their applications.
 
-**Database**: A structured collection of data held in a computer.
-GUI (Graphical User Interface): A user interface that allows users to interact with
-computers or computer programs.
+**Beautiful Soup** - A Python package for parsing HTML and XML documents.
 
-**HTML** (HyperText Markup Language): The standard markup language for building web
-browsers.
+**CSS (Cascading Style Sheets)** - A style sheet language used for web and mobile browsers.
 
-**Internet Access**: A router that connects with Wi-Fi.
+**GUI (Graphical User Interface)** - A user interface that allows users to interact with computers or computer programs.
 
-**ORM** (Object Relational Mapping): Django's ORM is a database API, allowing allowing the user to use Django models to directly insert, delete or query database information.
+**HTML (HyperText Markup Language)** - The standard markup language for building web browsers.
 
-**REST** (Representational State Transfer Protocol) API: A service or web API conforming to the REST design style.
+**JavaScript** - An object-oriented computer programming language commonly used to create interactive effects within web browsers.
 
-**User**: Another word referring to a customer. It is anyone who accesses the website intending to use the product.
+****ORM** (Object Relational Mapping)** - A database API that allows information to be directly inserted, deleted, or queried using Django models.
+
+**REST (Representational State Transfer Protocol) API** - A service or web API conforming to the REST design style.
+
+**Selenium** - A suite of tools for automating web browsers.
+
+**SQLite** - A database engine written in the C programming language. It is the most used database engine in the world.
+
