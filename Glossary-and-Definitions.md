@@ -1,9 +1,9 @@
 **Authors**: Estefania Barron, Vaelyn Dulce, Thomas Harlow, Natalie Mohun, Joshua Wang, and Yao Wang
 # Glossary
-**API**: (Application Programming Interface): Rules explaining the communication between
+**API** (Application Programming Interface): Rules explaining the communication between
 computers and their applications.
 
-**CSS**: (Cascading Style Sheets): A style sheet language used for web and mobile browsers. 
+**CSS** (Cascading Style Sheets): A style sheet language used for web and mobile browsers. 
 
 **Database**: A structured collection of data held in a computer.
 GUI (Graphical User Interface): A user interface that allows users to interact with
@@ -14,7 +14,7 @@ browsers.
 
 **Internet Access**: A router that connects with Wi-Fi.
 
-**ORM** (Object Relational Mapping) Django's ORM is a database API, allowing allowing the user to use Django models to directly insert, delete or query database information.
+**ORM** (Object Relational Mapping): Django's ORM is a database API, allowing allowing the user to use Django models to directly insert, delete or query database information.
 
 **REST** (Representational State Transfer Protocol) API: A service or web API conforming to the REST design style.
 
