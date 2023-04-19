@@ -10,6 +10,14 @@ A survey conducted by the Pew Research Center found that, in 2021, 75% of U.S. a
 
 Therefore, Team Gold from Old Dominion University proposes Booked. Our product is a web application that allows you to search for a book based on specific search criteria (binding, condition, edition, etc.) and display its cheapest total cost (including shipping and handling) from local, independent bookstores. The web application allows you to search for a specific book by filling out a form, and, upon its completion, Booked will look through independent seller websites for the book, compile all of its possible listings, and lay them out for you on a separate page.
 
-Please follow our user manual step-by-step for the best experience, and reach out if you have any feedback that would help us better our platform for your fellow book lovers.
+Please follow our user manual step-by-step for the best experience, and reach out if you have any feedback that would help us better our platform for your fellow book lovers. Once again, thank you for supporting Booked, and happy reading!
 
-Once again, thank you for supporting Booked, and happy reading!
+### Table of Contents
+
+* [Home](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/wiki)
+  * [The Problem](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/wiki#the-problem)
+  * [The Solution](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/wiki#the-solution)
+  * [Table of Contents](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/wiki#table-of-contents)
+* [Glossary and Definitions](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/wiki/Glossary-and-Definitions)
+* [Setting up the Back-End](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/wiki/Setting-up-the-Back-End)
+* [Setting up the Front-End](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/wiki/Setting-up-the-Front-End)
