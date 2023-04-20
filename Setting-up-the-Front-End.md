@@ -22,3 +22,10 @@ _Assuming the following link has been cloned successfully_
      - `npm install`
      - `npm run start`
 ## Website Walkthrough
+### Walkthrough
+
+
+
+
+![homewebsite](https://user-images.githubusercontent.com/98435631/233506457-f40048ff-e960-4d03-aef4-6c5b896d201c.png)
+
