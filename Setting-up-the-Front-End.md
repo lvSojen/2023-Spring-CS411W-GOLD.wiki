@@ -19,8 +19,7 @@ _Assuming the following link has been cloned successfully_
   - Inside the main directory, navigate to **/dev/frontend**:
     - `cd /dev/frontend`
   - In this directory, run the following commands:
-    npm install
-    ```
+    - `npm install`
     npm run start
     ```
 1. Navigate to the /dev/frontend directory
