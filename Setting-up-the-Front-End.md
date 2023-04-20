@@ -3,5 +3,6 @@
 
 
 The contents of this wiki will be focused on:
+* test
 
 # Project installation
