@@ -7,7 +7,7 @@ The contents of this wiki will be focused on:
 * Website Walkthrough
 * Search Form Walkthrough
 
-## # Project installation
+## Project Installation
 Clone the following github repository for the frontend:
 https://github.com/lvSojen/2023-Spring-CS411W-GOLD.git
 _Assuming the following link has been cloned successfully_
