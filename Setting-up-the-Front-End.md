@@ -14,7 +14,7 @@ https://github.com/lvSojen/2023-Spring-CS411W-GOLD.git
 
 _Assuming the following link has been cloned successfully_
 
-## To run the contents of the frontend:
+### To run the contents of the frontend:
 
   - Inside the main directory, navigate to **/dev/frontend**:
     - `cd /dev/frontend`
