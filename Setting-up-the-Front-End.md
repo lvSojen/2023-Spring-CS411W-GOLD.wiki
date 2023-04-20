@@ -3,6 +3,8 @@
 
 
 The contents of this wiki will be focused on:
-* test
+* Project installation
+* Website Walkthrough
+* Search Form Walkthrough
 
 # Project installation
