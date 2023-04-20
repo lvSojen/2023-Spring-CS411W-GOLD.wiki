@@ -20,4 +20,4 @@ _Assuming the following link has been cloned successfully_
     - `cd /dev/frontend`
   - In this directory, run the following commands:
      - `npm install`
-   - `npm run start`
+     - `npm run start`
