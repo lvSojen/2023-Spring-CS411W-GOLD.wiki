@@ -13,3 +13,8 @@ Clone the following github repository for the frontend:
 https://github.com/lvSojen/2023-Spring-CS411W-GOLD.git
 
 _Assuming the following link has been cloned successfully_
+
+## To run the contents of the frontend:
+
+* Navigate to the dev folder
+** You
