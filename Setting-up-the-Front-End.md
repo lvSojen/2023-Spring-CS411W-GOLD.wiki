@@ -19,4 +19,4 @@ _Assuming the following link has been cloned successfully_
 1. Navigate to the /dev/frontend directory
 2. In this directory, run the following command:
    - `npm install`
-     **npm run start
+   - `npm run start`
