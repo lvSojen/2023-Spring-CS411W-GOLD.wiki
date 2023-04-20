@@ -16,5 +16,9 @@ _Assuming the following link has been cloned successfully_
 
 ## To run the contents of the frontend:
 
+1. Navigate to the /dev/frontend directory
+2. In this directory, run the following command:
+   - `npm install
+     **npm run start
 * Navigate to the dev folder
 ** You
