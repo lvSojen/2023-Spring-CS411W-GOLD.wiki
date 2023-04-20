@@ -21,3 +21,4 @@ _Assuming the following link has been cloned successfully_
   - In this directory, run the following commands:
      - `npm install`
      - `npm run start`
+## Website Walkthrough
