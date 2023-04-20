@@ -8,3 +8,4 @@ The contents of this wiki will be focused on:
 * Search Form Walkthrough
 
 # Project installation
+Clone the following github repository for the frontend:
