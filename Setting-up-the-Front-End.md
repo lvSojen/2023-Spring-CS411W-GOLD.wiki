@@ -24,9 +24,7 @@ _Assuming the following link has been cloned successfully_
 ## Website Walkthrough
 ### Walkthrough
 
-
-
-
+Below we can see the landing page of the Booked website. Like most modern online stores you are immediately taken to the search page as part of the home page to not waste time and allow the user to start searching the website.
 
 ![homewebsite](https://user-images.githubusercontent.com/98435631/233506457-f40048ff-e960-4d03-aef4-6c5b896d201c.png)
 
