@@ -37,3 +37,10 @@ Below we can see the landing page of the Booked website. Like most modern online
 
 ![Sign-in](https://user-images.githubusercontent.com/98435631/233818143-e70d3016-3805-4433-856e-41ee35af7586.png)
 
+![Sign-up](https://user-images.githubusercontent.com/98435631/233818216-28e563a8-211f-4ccc-871e-7ff06f33a6c1.png)
+
+![about us](https://user-images.githubusercontent.com/98435631/233818280-767723fa-c09d-4cbf-b297-835ff38b16f5.png)
+
+![needhelpimage](https://user-images.githubusercontent.com/98435631/233818323-c0a8650e-e4f8-4fd0-8783-912c0c0882ba.png)
+
+![FAQimage](https://user-images.githubusercontent.com/98435631/233818357-13adad9f-6eb8-4b4d-8292-08625bad7e8e.png)
