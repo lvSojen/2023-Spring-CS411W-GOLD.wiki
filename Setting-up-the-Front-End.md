@@ -37,9 +37,11 @@ At the top of the header bar, you can click on the "Recommendations" button. By 
 
 ![Recommendations](https://user-images.githubusercontent.com/98435631/233818007-e943238e-231a-415c-abbe-08fa964f6916.png)
 
-
+On the header bar, to the right of the "Recommendations" button is the "Favorites" button with a star logo on the left side. By clicking on this button you will see all the books you already have in your favorites list! Unfortunately, this page of the website is also hard-coded to have Gates of Fire, The Hobbit, Dune and The Two Towers on the "Favorites" page. You can not remove any of the favorites from the page.
 
 ![Favorites](https://user-images.githubusercontent.com/98435631/233818053-f39be18d-88d2-4254-8a1e-aa6d6ee44be8.png)
+
+Next to the right of the "Favorites" button is the "Sign In" button. You will have to click on it to get to the Sign-In page. You will need to put a email address and password in order to sign into your account. The email address has to be filled in with a @ symbol between any amount of letters or numbers (for example: jlong@gmail.com). There are multiple issues currently with the sign-in. First, you do not need to include your password for the sign-in. Lastly the Sign-in page doesn't sign you into your account as there are currently no user accounts implemented in both the frontend and backend of the Booked Website.
 
 ![Sign-in](https://user-images.githubusercontent.com/98435631/233818143-e70d3016-3805-4433-856e-41ee35af7586.png)
 
