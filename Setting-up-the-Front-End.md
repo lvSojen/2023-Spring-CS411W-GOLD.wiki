@@ -45,12 +45,19 @@ Next to the right of the "Favorites" button is the "Sign In" button. You will ha
 
 ![Sign-in](https://user-images.githubusercontent.com/98435631/233818143-e70d3016-3805-4433-856e-41ee35af7586.png)
 
+To the right of the "Sign-In" button is the "Sign-Up" button. Here you will have to fill in all fields below in order to sign-up for an account. As mentioned before there are no accounts implemented in the developer code. If one field is not filled in there will be a pop-up message requiring you to fill in that field.
+
 ![Sign-up](https://user-images.githubusercontent.com/98435631/233818216-28e563a8-211f-4ccc-871e-7ff06f33a6c1.png)
+
+The next button you can click on is the "About" button on the header bar. Here you can see our purposes for creating the website as well as the people who worked on the website. You can click on the pictures of the developers and see what the developers do in their free time.
 
 ![about us](https://user-images.githubusercontent.com/98435631/233818280-767723fa-c09d-4cbf-b297-835ff38b16f5.png)
 
+Next up is the "Help" button right next to the "About" button on the header bar. The help button is where you will get all the information needed to use the search form. Read through the step-by-step process then apply the knowledge to the search form. You can go back to the search form by clicking on the "Home" button on the header bar.
+
 ![needhelpimage](https://user-images.githubusercontent.com/98435631/233818323-c0a8650e-e4f8-4fd0-8783-912c0c0882ba.png)
+
+The last button to be featured on the header bar is the "FAQ" page. This page will answer any common questions that have occurred during or after you are done searching for your book.
 
 ![FAQimage](https://user-images.githubusercontent.com/98435631/233818357-13adad9f-6eb8-4b4d-8292-08625bad7e8e.png)
 
-### Search Form Walkthrough
