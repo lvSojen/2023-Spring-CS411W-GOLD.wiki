@@ -44,3 +44,5 @@ Below we can see the landing page of the Booked website. Like most modern online
 ![needhelpimage](https://user-images.githubusercontent.com/98435631/233818323-c0a8650e-e4f8-4fd0-8783-912c0c0882ba.png)
 
 ![FAQimage](https://user-images.githubusercontent.com/98435631/233818357-13adad9f-6eb8-4b4d-8292-08625bad7e8e.png)
+
+### Search Form Walkthrough
