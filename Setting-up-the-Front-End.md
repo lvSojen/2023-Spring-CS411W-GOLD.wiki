@@ -1,3 +1,4 @@
+
 **Authors**: Thomas Harlow, Joshua Wang, and Yao Wang
 # Booked Front-end
 
@@ -28,3 +29,4 @@ Below we can see the landing page of the Booked website. Like most modern online
 
 ![homewebsite](https://user-images.githubusercontent.com/98435631/233506457-f40048ff-e960-4d03-aef4-6c5b896d201c.png)
 
+![homescreen3](https://user-images.githubusercontent.com/98435631/233817900-8575aff2-724b-4669-bea7-5cbe97cb22df.png)
