@@ -28,7 +28,7 @@ Below we can see the landing page of the Booked website. Like most modern online
 
 ![homewebsite](https://user-images.githubusercontent.com/98435631/233506457-f40048ff-e960-4d03-aef4-6c5b896d201c.png)
 
-It is advised to fill in all of the search criteria in the image below. We will get to the specifics of the search form page in the search walkthrough section. 
+It is advised to fill in all of the search criteria in the image below. If you fill in all the information for each criteria it will provide the most accurate results.
 
 ![homescreen3](https://user-images.githubusercontent.com/98435631/233817900-8575aff2-724b-4669-bea7-5cbe97cb22df.png)
 
