@@ -6,7 +6,6 @@
 The contents of this wiki will be focused on:
 * Project installation
 * Website Walkthrough
-* Search Form Walkthrough
 
 ## Project Installation
 Clone the following github repository for the frontend:
