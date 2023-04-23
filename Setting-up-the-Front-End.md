@@ -37,6 +37,8 @@ At the top of the header bar, you can click on the "Recommendations" button. By 
 
 ![Recommendations](https://user-images.githubusercontent.com/98435631/233818007-e943238e-231a-415c-abbe-08fa964f6916.png)
 
+
+
 ![Favorites](https://user-images.githubusercontent.com/98435631/233818053-f39be18d-88d2-4254-8a1e-aa6d6ee44be8.png)
 
 ![Sign-in](https://user-images.githubusercontent.com/98435631/233818143-e70d3016-3805-4433-856e-41ee35af7586.png)
