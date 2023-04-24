@@ -34,6 +34,14 @@ You can see the landing page of the Booked website below. Like most online store
 It is advised that you fill in all of the search criteria (seen in the image below). Filling in more fields makes for more accurate results! As of right now, the language, edition, and format fields are not supported.
 
 ![](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/blob/main/wikiImages/Search.PNG)
+
+### Entering Data
+From the image before we can see all the various input fields that we are able to use to search for that specific book you are looking for.
+In this example we are searching for the Book _Foundation_ with a **Binding** of _Paerpback_ and a **Zipcode/Max Distance** of _Zip: 23456 and a max distance of 30 miles_.
+
+### Search Results Data
+Here we get displayed the search results. As you can see, only two results were found. This is what the user would be displayed from their entered data. Every search field works besides the language, edition, and format mentioned earlier.
+
 ## Recommendations
 In the header, you can click on the "Recommendations" button. By clicking on this button, you will be able to go to the Recommendations Page and see the latest novels for you! Since Team Gold didn't have time to implement this page dynamically, they recommended some popular reads from this year.
 
