@@ -1,5 +1,5 @@
 
-**Authors**: Thomas Harlow, Joshua Wang, and Yao Wang
+**Authors**: Vaelyn Dulce, Thomas Harlow, Joshua Wang, and Yao Wang
 
 # Booked Front-End
 
@@ -50,7 +50,7 @@ Next to the "Favorites" button is the "Sign In" button. After clicking the butto
 To the right of the "Sign-In" button is the "Sign-Up" button. Here, you will have to fill in all fields below to sign up for an account. If one field is not filled, in there will be a pop-up message requiring you to fill in that field. Once again, user accounts are not yet supported. This page was also included for completeness.
 
 ![](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/blob/main/wikiImages/SignUp.PNG)
-## About The Team
+## About
 The next button you can click on is the "About" button in the header. Here, you can see our purposes for creating the website as well as the people who worked on the website. You can click on the pictures of the developers and see what the developers do in their free time.
 
 ![](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/blob/main/wikiImages/AboutUs.PNG)
@@ -59,7 +59,7 @@ Next up is the "Help" button. The Help Page is where you will get all the inform
 
 ![](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/blob/main/wikiImages/Help.PNG)
 ## Frequently Asked Questions (FAQ)
-The last button to be featured in the header is the "FAQ" page. This page will answer some common question brought up by Booked users.
+The last button to be featured in the header is the "FAQ" page. This page will answer some common questions brought up by Booked users.
 
 ![](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/blob/main/wikiImages/FAQ.PNG)
 
