@@ -23,40 +23,42 @@ _Assuming the following link has been cloned successfully_
      - `npm install`
      - `npm run dev`
 
-## Website Walkthrough
+# Website Walkthrough
 
+## Home Page
 You can see the landing page of the Booked website below. Like most online stores, you are immediately taken to the Home Page. Our form is the first thing you see, so you can start searching for books right away!
 
 ![homewebsite](https://user-images.githubusercontent.com/98435631/233506457-f40048ff-e960-4d03-aef4-6c5b896d201c.png)
 
+## Search
 It is advised that you fill in all of the search criteria (seen in the image below). Filling in more fields makes for more accurate results! As of right now, the language, edition, and format fields are not supported.
 
 ![](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/blob/main/wikiImages/Search.PNG)
-
+## Recommendations
 In the header, you can click on the "Recommendations" button. By clicking on this button, you will be able to go to the Recommendations Page and see the latest novels for you! Since Team Gold didn't have time to implement this page dynamically, they recommended some popular reads from this year.
 
 ![](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/blob/main/wikiImages/Recommendation.PNG)
-
+## Favorites
 In the header, you can also click on the "Favorites" button. By clicking on this button, you will see all the books that you have favorited! As of right now, this page is hard-coded to list the Gates of Fire, The Hobbit, Dune, and The Two Towers, and they can't be removed.
 
 ![](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/blob/main/wikiImages/Favorites.PNG)
-
+## Sign In
 Next to the "Favorites" button is the "Sign In" button. After clicking the button, you will need to enter your email address and password to sign into your account. There are currently no user accounts for the Booked website. This page was included for completeness.
 
 ![](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/blob/main/wikiImages/SignIn.PNG)
-
+## Sign Up
 To the right of the "Sign-In" button is the "Sign-Up" button. Here, you will have to fill in all fields below to sign up for an account. If one field is not filled, in there will be a pop-up message requiring you to fill in that field. Once again, user accounts are not yet supported. This page was also included for completeness.
 
 ![](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/blob/main/wikiImages/SignUp.PNG)
-
+## About The Team
 The next button you can click on is the "About" button in the header. Here, you can see our purposes for creating the website as well as the people who worked on the website. You can click on the pictures of the developers and see what the developers do in their free time.
 
 ![](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/blob/main/wikiImages/AboutUs.PNG)
-
+## Help
 Next up is the "Help" button. The Help Page is where you will get all the information needed to use the form on the Home Page. Read through the step-by-step process then apply that knowledge to the search form. You can go back to the search form by clicking on the "Home" button in the header.
 
 ![](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/blob/main/wikiImages/Help.PNG)
-
+## Frequently Asked Questions (FAQ)
 The last button to be featured in the header is the "FAQ" page. This page will answer some common question brought up by Booked users.
 
 ![](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/blob/main/wikiImages/FAQ.PNG)
