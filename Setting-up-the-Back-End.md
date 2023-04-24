@@ -1,5 +1,4 @@
 **Authors**: Estefania Barron and Natalie Mohun
-Back-end for Booked prototype. Team Gold, CS 411W.
 
 # Booked-back-end
 
@@ -13,12 +12,12 @@ The contents of this wiki will be focused on:
   - Data Requests and Filtering
 
 ## Project Installation
-### Clone the following Booked Back End Repository:
+### Clone the Following Booked Back End Repository:
 https://github.com/EstefaniaBarron/Booked-back-end
 
 _Assuming the above repository has been successfully cloned_
 
-### To run the contents of the Booked Back End Repository:
+### To Run the Contents of the Booked Back End Repository:
 
 - Install all dependencies
   - Inside the main directory, navigate to **DataBase/bookedDataBase**:
@@ -47,9 +46,9 @@ To use the webpage scraper:
   - [Prince Books](https://www.prince-books.com/)
   - [Second and Charles](https://www.2ndandcharles.com/)
 - The library used to run the scraper (Selenium) tends to take a lot of processing power. It _sometimes_ crashes Google Chrome web browser.
-- All results of running the script are added to the database, not outputed anywhere.
+- All results of running the script are added to the database, not outputted anywhere.
 
-## Accessing of Database
+## Accessing the Database
 
 To access and visualize database contents:
 
@@ -57,12 +56,11 @@ To access and visualize database contents:
 2. Run the following command: `python manage.py runserver`
 3. Open web browser of choice (the right choice is always Crome...)
 4. On the browser, go to localhost: **http://127.0.0.1:8000/**
-5. Click on any of the three endpoints that appear on the screen to see the data:
-   ![Alt text](image.png)
+5. Click on any of the three endpoints that appear on the screen to see the data.
 
 ## REST API Usage
 
-### Endpoint and Data Models Overview
+### Endpoint and Data Models Overview:
 
 The REST API has three end points:
 
@@ -79,7 +77,7 @@ The REST API has three end points:
 
     }
 
-    - Locations contains a list of **addresess** for physical store locations. The **address object** is in the following form:
+    Locations contains a list of **addresses** for physical store locations. The **address object** is in the following form:
 
     {
 
@@ -109,7 +107,7 @@ The REST API has three end points:
          author: (str) Book author,
 
          binding: (str) Two only possible values are
-                 "Paperback"or "Hardcover"
+                 "Paperback" or "Hardcover"
 
          availability: (list) List of **listing objects**
 
@@ -135,7 +133,7 @@ The REST API has three end points:
 
 ## Data Requests and Filtering
 
-**NOTE:** Only GET opperations are currently supported
+**NOTE:** Only GET operations are currently supported
 
 **NOTE:** **_Filtering is currently only available on Books data_**
 
@@ -190,10 +188,10 @@ Book Exchange: Inventory not available online
 
 Eleanor's Norfolk: Inventory not available online
 
-# Populate DJANGO ORM Database commands:
+# Populate DJANGO ORM Database Commands
 
 use the automation script, automationFill.py path: .../Booked-back-end/DataBase/bookedDataBase/automationFill.py
 
-# Server update
+# Server Update
 
-after the automation script runs,run python manage.py makemigrations to update the database
+after the automation script runs, run python manage.py makemigrations to update the database
