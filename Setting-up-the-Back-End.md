@@ -1,6 +1,6 @@
 **Authors**: Estefania Barron and Natalie Mohun
 
-# Booked-back-end
+# Booked Back-End
 
 The contents of this wiki will be focused on:
 
