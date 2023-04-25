@@ -49,7 +49,7 @@ Here we get displayed the search results. As you can see, only two results were 
 <strong>(1)Book title: Foundation, User zipcode is 23456, maximum distance is within 30 miles.</strong>
 ![](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/blob/main/wikiImages/SearchResults.png)
 <strong>(2)Book title: Foundation, Author: Isaac Asimov condition: New, User zipcode and maximum distance are not specified</strong>
-![](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/blob/main/wikiImages/SearchResults.png)
+![](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/blob/main/wikiImages/SearchResults2.png)
 
 ## Recommendations
 In the header, you can click on the "Recommendations" button. By clicking on this button, you will be able to go to the Recommendations Page and see the latest novels for you! Since Team Gold didn't have time to implement this page dynamically, they recommended some popular reads from this year.
