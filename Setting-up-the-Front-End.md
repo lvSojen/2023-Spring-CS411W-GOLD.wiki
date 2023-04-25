@@ -1,6 +1,6 @@
 
 **Authors**: Vaelyn Dulce, Thomas Harlow, Joshua Wang, and Yao Wang
-![contributions](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/wiki/Setting-up-the-Front-End/_history)
+[contributions](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/wiki/Setting-up-the-Front-End/_history)
 # Booked Front-End
 
 The contents of this wiki will be focused on:
