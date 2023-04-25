@@ -46,7 +46,7 @@ To use the Distance feature, we must first ensure that the user has entered thei
 The Distance measurement is achieved in the front-end by calling the Google Maps Geocoding API to obtain the latitude and longitude of both the store and user's zip codes. Once both sets of coordinates are acquired, we can calculate the distance between the two zip codes and display it on the front-end. If the user does not specify their zip code, the distance column will return "unknown."
 
 Here we get displayed the search results. As you can see, only two results were found. This is what the user would be displayed from their entered data. Every search field works besides the language, edition, and format mentioned earlier.<br />
-User zipcode is 23456, maximum distance is within 30 miles.
+<strong>User zipcode is 23456, maximum distance is within 30 miles.</strong>
 ![](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/blob/main/wikiImages/SearchResults.png)
 
 ## Recommendations
