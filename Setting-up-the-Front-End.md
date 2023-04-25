@@ -37,18 +37,22 @@ It is advised that you fill in all of the search criteria (seen in the image bel
 
 ### Entering Data
 From the image before we can see all the various input fields that we are able to use to search for that specific book you are looking for.
-In this example we are searching for the Book _Foundation_ with a **Binding** of _Paerpback_ and a **Zipcode/Max Distance** of _Zip: 23456 and a max distance of 30 miles_.
+In this example we are searching for the Book _Foundation_ with a **Binding** of _Paperback_ and a **Zipcode/Max Distance** of _Zip: 23456 and a max distance of 30 miles_.
 ![](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/blob/main/wikiImages/SearchEnter.png)
 
-### Search Results that displays Distance and other data
+### Search Results that Displays Distance and Other Data
 To use the Distance feature, we must first ensure that the user has entered their zip code in the previous search fields. Once the zip code is provided, with or without a maximum distance constraint, the Booked search will return the accurate distance between the bookstore and the user's zip code in miles.
 
 The Distance measurement is achieved in the front-end by calling the Google Maps Geocoding API to obtain the latitude and longitude of both the store and user's zip codes. Once both sets of coordinates are acquired, we can calculate the distance between the two zip codes and display it on the front-end. If the user does not specify their zip code, the distance column will return "unknown."
 
 Here we get displayed the search results. As you can see, only two results were found. This is what the user would be displayed from their entered data. Every search field works besides the language, edition, and format mentioned earlier.<br />
-<strong>(1)Book title: Foundation, User zipcode is 23456, maximum distance is within 30 miles.</strong>
+
+<strong>(1) Book title: Foundation, User zipcode is 23456, maximum distance is within 30 miles.</strong>
+
 ![](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/blob/main/wikiImages/SearchResults.png)
-<strong>(2)Book title: Foundation, Author: Isaac Asimov condition: New, User zipcode and maximum distance are not specified</strong>
+
+<strong>(2) Book title: Foundation, Author: Isaac Asimov condition: New, User zipcode and maximum distance are not specified</strong>
+
 ![](https://github.com/lvSojen/2023-Spring-CS411W-GOLD/blob/main/wikiImages/SearchResults2.png)
 
 ## Recommendations
